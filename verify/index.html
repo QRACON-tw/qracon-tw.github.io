@@ -31,7 +31,8 @@
       <div class="hero__text">
         <p class="eyebrow">QRACON / CERTIFICATE VERIFICATION</p>
         <h1 id="title">證書查證</h1>
-        <p class="lede">QRACON 學生量子電腦年會發出的參與證明、工作人員證明、冒險紀錄與學習心得，都能在這裡核對。輸入印章上的驗證編號與文件上的本名，就會顯示主辦單位留存的原件，讓你逐頁比對。</p>
+        <p class="lede"><span class="nw">QRACON 學生量子電腦年會</span><span class="nw">發出的參與證明、</span><span class="nw">工作人員證明、</span><span class="nw">冒險紀錄與學習心得，</span><span class="nw">都能在這裡核對。</span></p>
+        <p class="lede lede--next"><span class="nw">輸入印章上的驗證編號</span><span class="nw">與文件上的本名，</span><span class="nw">就會顯示主辦單位留存的原件，</span><span class="nw">讓你逐頁比對。</span></p>
         <ol class="steps" role="list">
           <li><b>01</b><span>找到印章中間的 6 碼驗證編號</span></li>
           <li><b>02</b><span>填入文件上的本名（不含暱稱）</span></li>
@@ -50,13 +51,13 @@
             <input class="field__input field__input--code" id="code" name="code" maxlength="10" autocomplete="off"
                    autocapitalize="characters" spellcheck="false" inputmode="text" placeholder="A1B2C3"
                    aria-describedby="code-hint" required>
-            <p class="field__hint" id="code-hint">印章中間的 6 碼，英文字母與數字，大小寫皆可。</p>
+            <p class="field__hint" id="code-hint"><span class="nw">印章中間的 6 碼，</span><span class="nw">英文字母與數字，</span><span class="nw">大小寫皆可。</span></p>
           </div>
           <div class="field">
             <label class="field__label" for="name">文件上的本名</label>
             <input class="field__input" id="name" name="name" maxlength="40" autocomplete="off" spellcheck="false"
                    placeholder="例如 王小明" aria-describedby="name-hint" required>
-            <p class="field__hint" id="name-hint">只填本名，暱稱與「・」後面的文字不用填。</p>
+            <p class="field__hint" id="name-hint"><span class="nw">只填本名，</span><span class="nw">暱稱與「・」後面的文字不用填。</span></p>
           </div>
           <p class="form-error" id="form-error" role="alert"></p>
           <button class="btn btn--ink btn--block" type="submit" id="submit">
@@ -69,29 +70,69 @@
     <section class="result wrap" id="result" aria-live="polite" hidden></section>
 
     <section class="where wrap" aria-labelledby="where-title">
-      <div class="where__head">
+      <header class="where__head">
         <p class="eyebrow">HOW TO READ</p>
         <h2 id="where-title">編號在哪裡</h2>
-      </div>
+        <p class="where__lede"><span class="nw">每份文件都蓋有一枚官方印章，</span><span class="nw">驗證編號就在印章正中間。</span></p>
+      </header>
+
       <div class="where__body">
         <figure class="where__seal">
-          <img src="assets/seal-sample.png" alt="官方印章示意：上圈是 QRACON 與年份，中間一行是 6 碼驗證編號，下圈是文件標語" width="240" height="240" loading="lazy">
+          <img src="assets/seal-sample.png" alt="官方印章示意：上圈是 QRACON 與年份，中間一行是 6 碼驗證編號，下圈是文件標語" width="480" height="480" loading="lazy">
+          <figcaption>印章示意，編號為範例</figcaption>
         </figure>
-        <dl class="where__rows">
-          <div><dt>上圈</dt><dd>QRACON 與發出年份</dd></div>
-          <div><dt>中間</dt><dd>6 碼驗證編號，每份文件都不同</dd></div>
-          <div><dt>下圈</dt><dd>文件標語：<span class="tnum">QUANTUM EXPLORER</span> 參與證明、<span class="tnum">KEEPER OF THE QUBITS</span> 工作人員證明、<span class="tnum">QUANTUM ADVENTURER</span> 冒險紀錄、<span class="tnum">OBSERVED &amp; REFLECTED</span> 學習心得</dd></div>
-          <div><dt>易混字</dt><dd>編號同時使用英文字母與數字：<b class="code">0</b> 是數字零、<b class="code">O</b> 是英文字母；<b class="code">1</b>、<b class="code">I</b>、<b class="code">L</b> 也是不同字元，請照印章輸入。</dd></div>
-        </dl>
+
+        <ol class="anatomy" role="list">
+          <li class="anatomy__row">
+            <span class="anatomy__pos">上圈</span>
+            <div class="anatomy__main">
+              <p class="anatomy__value tnum">QRACON 2026</p>
+              <p class="anatomy__note">主辦單位與發出年份</p>
+            </div>
+          </li>
+          <li class="anatomy__row anatomy__row--key">
+            <span class="anatomy__pos">中間</span>
+            <div class="anatomy__main">
+              <p class="anatomy__value"><span class="code-chip">A1B2C3</span></p>
+              <p class="anatomy__note"><span class="nw">6 碼驗證編號，</span><span class="nw">每份文件都不同。</span><span class="nw">查證時輸入這一行。</span></p>
+            </div>
+          </li>
+          <li class="anatomy__row">
+            <span class="anatomy__pos">下圈</span>
+            <div class="anatomy__main">
+              <p class="anatomy__note">文件標語，看得出是哪一種文件</p>
+              <dl class="slogans">
+                <div><dt>QUANTUM EXPLORER</dt><dd>參與證明</dd></div>
+                <div><dt>KEEPER OF THE QUBITS</dt><dd>工作人員證明</dd></div>
+                <div><dt>QUANTUM ADVENTURER</dt><dd>冒險紀錄</dd></div>
+                <div><dt>OBSERVED &amp; REFLECTED</dt><dd>學習心得</dd></div>
+              </dl>
+            </div>
+          </li>
+        </ol>
+      </div>
+
+      <div class="glyphs" aria-labelledby="glyphs-title">
+        <div class="glyphs__head">
+          <h3 id="glyphs-title">容易看錯的字</h3>
+          <p><span class="nw">編號同時使用英文字母與數字，</span><span class="nw">下面五個都是不同的字元。</span><span class="nw">請照印章逐字輸入，</span><span class="nw">大小寫皆可。</span></p>
+        </div>
+        <ul class="glyphs__list" role="list">
+          <li><b class="glyph">0</b><span>數字零<small>中間有一點</small></span></li>
+          <li><b class="glyph">O</b><span>字母 O<small>中間空白</small></span></li>
+          <li><b class="glyph">1</b><span>數字一<small>上方有斜勾</small></span></li>
+          <li><b class="glyph">I</b><span>字母 I<small>上下有橫線</small></span></li>
+          <li><b class="glyph">L</b><span>字母 L<small>底部向右轉</small></span></li>
+        </ul>
       </div>
     </section>
   </main>
 
   <footer class="foot">
     <div class="wrap foot__inner">
-      <p class="foot__note">編號與姓名只在你的瀏覽器裡運算，不會傳到任何伺服器。網站上的文件都經過加密，只有正確的編號加上本名才能開啟。</p>
-      <p class="foot__note">查不到或有疑問，請來信 <a href="mailto:sqcs12345@gmail.com">sqcs12345@gmail.com</a>，並附上文件上的編號與本名。偽造或變造證明文件，主辦單位將依法追究。</p>
-      <p class="foot__sign">QRACON 學生量子電腦年會<span aria-hidden="true">／</span>EntangleTech 前瞻量子教育平台</p>
+      <p class="foot__note"><span class="nw">編號與姓名只在你的瀏覽器裡運算，</span><span class="nw">不會傳到任何伺服器。</span><span class="nw">網站上的文件都經過加密，</span><span class="nw">只有正確的編號加上本名才能開啟。</span></p>
+      <p class="foot__note"><span class="nw">查不到或有疑問，</span><span class="nw">請來信 <a href="mailto:sqcs12345@gmail.com">sqcs12345@gmail.com</a>，</span><span class="nw">並附上文件上的編號與本名。</span><span class="nw">偽造或變造證明文件，</span><span class="nw">主辦單位將依法追究。</span></p>
+      <p class="foot__sign"><span class="nw">QRACON 學生量子電腦年會</span><span aria-hidden="true">／</span><span class="nw">EntangleTech 前瞻量子教育平台</span></p>
     </div>
   </footer>
 
