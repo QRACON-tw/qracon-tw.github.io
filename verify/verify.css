@@ -154,6 +154,10 @@ p, dd, li, figcaption { text-wrap: pretty; line-break: strict; }
 .glyph { font-family: var(--font-code); font-weight: 700; font-size: 2.75rem; line-height: 1; }
 .glyphs__list span { display: grid; font-size: 0.875rem; font-weight: 700; line-height: 1.4; }
 .glyphs__list small { font-size: 0.75rem; font-weight: 400; color: var(--color-ink-muted); }
+.glyphs__list li { container-type: inline-size; }
+.glyphs__list span, .glyphs__list small { white-space: nowrap; }
+/* 字卡太窄時（手機或放大字級）只留字元與名稱，不讓說明斷成好幾行 */
+@container (max-width: 6rem) { .glyphs__list small { display: none; } }
 
 /* 頁尾：黑底 */
 .foot { background: var(--color-ink); color: #b3b3b3; }
