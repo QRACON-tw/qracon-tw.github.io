@@ -148,9 +148,7 @@ p, dd, li, figcaption { text-wrap: pretty; line-break: strict; }
 .slogans dt { font-family: var(--font-sign); font-weight: 800; font-size: 1.0625rem; letter-spacing: 0.06em; line-height: 1.25; }
 .slogans dd { font-size: 0.875rem; color: var(--color-ink-soft); }
 
-.glyphs { display: grid; grid-template-columns: minmax(12rem, 20rem) minmax(0, 1fr); gap: 1.5rem clamp(2rem, 5vw, 5rem); padding-top: clamp(2rem, 4vw, 2.5rem); border-top: 1px solid var(--color-rule-fine); align-items: start; }
-.glyphs h3 { font-size: 1.25rem; font-weight: 900; letter-spacing: 0.04em; }
-.glyphs__head p { margin-top: 0.4rem; color: var(--color-ink-soft); font-size: 0.9375rem; }
+.glyphs { padding-top: clamp(2rem, 4vw, 2.5rem); border-top: 1px solid var(--color-rule-fine); }
 .glyphs__list { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.5rem; margin: 0; padding: 0; list-style: none; }
 .glyphs__list li { display: grid; justify-items: center; gap: 0.5rem; padding: 1rem 0.5rem 0.85rem; border: 1px solid var(--color-ink); border-radius: var(--radius-ticket); background: var(--color-white); text-align: center; }
 .glyph { font-family: var(--font-code); font-weight: 700; font-size: 2.75rem; line-height: 1; }
@@ -167,8 +165,7 @@ p, dd, li, figcaption { text-wrap: pretty; line-break: strict; }
 /* 平板以下 */
 @media (max-width: 60rem) {
   .hero { grid-template-columns: 1fr; }
-  .where__body, .glyphs { grid-template-columns: minmax(9rem, 13rem) minmax(0, 1fr); gap: 1.5rem 2rem; }
-  .glyphs { grid-template-columns: 1fr; }
+  .where__body { grid-template-columns: minmax(9rem, 13rem) minmax(0, 1fr); gap: 1.5rem 2rem; }
   .br-wide { display: none; }
 }
 @media (max-width: 40rem) {
